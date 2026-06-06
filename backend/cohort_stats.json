@@ -1,0 +1,22 @@
+{
+    "0": {
+        "pregnancies": 2.0,
+        "glucose": 108.0,
+        "bloodPressure": 70.0,
+        "skinThickness": 27.0,
+        "insulin": 108.1,
+        "bmi": 30.299999999999997,
+        "pedigree": 0.3415,
+        "age": 27.0
+    },
+    "1": {
+        "pregnancies": 4.0,
+        "glucose": 141.0,
+        "bloodPressure": 74.8,
+        "skinThickness": 32.4,
+        "insulin": 167.8,
+        "bmi": 34.33,
+        "pedigree": 0.461,
+        "age": 36.0
+    }
+}
